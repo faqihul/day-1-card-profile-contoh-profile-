@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1,6;
+    color: #333;;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 15px 0;
+    text-align: center;
+}
+header a {
+    color: #f4f4f4;
+    text-decoration: none;
+    padding: 0 10px;
+font-weight: bold;
+}
+header a:hover {
+    color: #f90;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.profile-section {
+    text-align: center;
+}
+
+.fotoqihul {
+    width: 200px;
+    height: 200px;
+
+    border-radius: 50%;
+    object-fit:cover;
+    border: 5px solid #333;
+    margin-top: 10px;
+}
+
+h1,h2,h3 {
+    color: #f90;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 200%;
+}
+
+th{
+    background-color: #333;
+    color: #ddd;
+}
+
+.from-group{
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    border: 1px dashed #ccc;
+    border-radius: 4px;
+}
+
+button :haver {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
